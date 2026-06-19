@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "chinese-crafting",
+  "version": "${version}",
+  "name": "Chinese Crafting",
+  "description": "使用汉字合成所有物品！拆解台可将物品拆成汉字，工作台用原木制作。",
+  "authors": ["Developer"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.chinesecrafting.ChineseCraftingMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
